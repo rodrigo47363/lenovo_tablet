@@ -1,0 +1,12 @@
+# Llaves y firmas locales
+.keys/
+*.jks
+*.idsig
+
+# Binarios grandes (ver SHA256SUMS y docs/10-herramientas-y-archivos.md)
+*.apk
+
+# Python / temporales
+__pycache__/
+*.py[cod]
+.DS_Store

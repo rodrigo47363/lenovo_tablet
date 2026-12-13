@@ -1,0 +1,89 @@
+# Estado Lenovo TB-J606L (HA1NKLG3)
+# Generado: 2026-12-11 21:33:42 CST
+
+## Fecha / uptime
+Fri Dec 11 21:33:42 CST 2026
+ 21:33:42 up  4:10,  0 users,  load average: 0.01, 0.60, 2.56
+
+## Identidad
+ro.product.model=Lenovo TB-J606L
+ro.product.device=J606L
+ro.product.board=bengal
+ro.product.cpu.abi=arm64-v8a
+ro.build.version.release=11
+ro.build.version.sdk=30
+ro.build.display.id=TB-J606L_S320317_230810_ROW
+ro.build.version.security_patch=2023-07-05
+ro.serialno=HA1NKLG3
+uname=4.19.157-perf+
+
+## Conexión
+5555
+    inet 192.168.1.99/24 brd 192.168.1.255 scope global wlan0
+
+## Flags de provisionamiento / FRP
+secure_frp_mode=0
+user_setup_complete=1
+device_provisioned=1
+navigation_mode=0
+lockscreen.disabled=0
+
+## FRP / arranque
+bootreason=reboot,factory_reset
+flash_locked=1
+frp_pst=/dev/block/bootdevice/by-name/frp
+oem_unlock_allowed=0
+
+## Setup Wizard / Home
+enabled=0
+com.tblenovo.launcher/com.android.searchlauncher.SearchLauncher
+
+## Barra de estado
+    mDisabled1=0x0
+    mDisabled2=0x0
+
+## Bloqueo de pantalla
+User State:
+  User 0
+    SP Handle: <SP_HANDLE_REDACTADO>
+    Last changed: 2026-12-11 20:56:27 (e037f793565506b2)
+    SID: 3a8d91c78a1b9a1a
+    Quality: 0
+    CredentialType: Pattern
+    SeparateChallenge: true
+    Metrics: known
+  
+Storage:
+
+## Cuentas
+  Accounts: 1
+    Account {name=<tu-cuenta>@gmail.com, type=com.google}
+
+## Accesibilidad
+accessibility_enabled=0
+enabled_accessibility_services=
+
+## Shizuku / root
+  7854 shell        shizuku_server
+sin binario su
+
+## Batería / almacenamiento
+  status: 2   health: 2   level: 100 
+/dev/block/dm-12 102G  8.4G   94G   9% /data/user/0
+
+## Actividad en primer plano
+    mResumedActivity: ActivityRecord{debd690 u0 com.aurora.store/.ComposeActivity t139}
+
+## Paquetes
+total=295
+usuario=15
+sistema=280
+deshabilitados=0
+
+## Últimas líneas FRP (logcat)
+12-11 21:15:40.645  3026 18984 I FRP     : (REDACTED) [FrpUpdateIntentOperation] Setting FRP receiver enabled state to %s
+12-11 21:15:40.653  3026 18941 I FRP     : (REDACTED) [FrpUpdateIntentOperation] Intent received: %s
+12-11 21:15:40.669  3026 18941 I FRP     : [FrpUpdateIntentOperation] No FRP data present in app restriction, using current Google accounts. [CONTEXT service_id=341 ]
+12-11 21:15:40.694  3026 18941 I FRP     : (REDACTED) [FactoryResetProtectionManager] Updating data block with %d accountIds (lockscreen sufficient = %b)
+12-11 21:15:40.736  3026 18941 I FRP     : (REDACTED) [PersistentDataBlockImpl] Writing container to disk with %d profile blocks and %d encrypted profile blocks
+12-11 21:15:40.748  3026 18941 I FRP     : (REDACTED) [FactoryResetProtectionManager] Write complete, result: %d

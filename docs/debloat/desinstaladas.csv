@@ -1,0 +1,35 @@
+paquete,grupo,bytes,motivo
+com.lenovo.EngineeringCode,lenovo,726941,Menú de pruebas de fábrica
+com.lenovo.dsa,lenovo,389542,Servicio de despliegue empresarial (OCZ)
+com.lenovo.loggerpannel,lenovo,882072,Panel de logs de Lenovo
+com.lenovo.lsf,lenovo,3890560,Lenovo ID (cuenta Lenovo)
+com.lenovo.lsf.device,lenovo,458781,Lenovo Push
+com.lenovo.ocpl,lenovo,1585259,Descargador de cliente OCZ
+com.lenovo.productivity.service,lenovo,17133570,Servicio de productividad/telemetría
+com.tblenovo.lenovowhatsnew,lenovo,1963947,"""Novedades"" de Lenovo"
+com.tblenovo.setup,lenovo,22677254,Extensión del asistente de Lenovo
+com.google.android.youtube,google,70104273,YouTube
+com.google.android.apps.youtube.music,google,83260300,YouTube Music
+com.google.android.apps.photos,google,76956923,Google Fotos
+com.google.android.apps.maps,google,78112338,Google Maps
+com.google.android.apps.docs,google,40510280,Google Drive
+com.google.android.videos,google,28518648,Play Películas
+com.google.android.apps.books,google,31108774,Play Libros
+com.google.android.apps.subscriptions.red,google,20845889,Google One
+com.google.android.apps.tachyon,google,52068326,Duo/Meet
+com.google.android.apps.wellbeing,google,27276167,Bienestar digital
+com.google.android.apps.kids.home,google,14805884,Kids Space
+com.google.android.apps.googleassistant,google,2532335,Asistente de Google
+com.google.android.googlequicksearchbox,google,286840556,App Google / búsqueda
+com.google.android.apps.mediahome.launcher,google,9666553,Launcher multimedia de Google
+com.google.android.apps.restore,google,28130068,Restauración de datos
+com.google.android.onetimeinitializer,google,168353,Inicialización única
+com.google.android.partnersetup,google,553609,Configuración de socios
+com.google.android.feedback,google,674938,Comentarios de Google
+com.google.android.printservice.recommendation,google,126453,Recomendación de impresión
+com.google.android.tag,google,694792,Lector de etiquetas NFC
+com.google.android.gms.location.history,google,45780,Historial de ubicación
+com.google.mainline.telemetry,google,21015,Telemetría de Mainline
+com.android.chrome,google,232917415,Chrome (se usa Firefox)
+com.lenovo.tab_p11,lenovo,74696647,"Demo/contenido ""Lenovo Tab P11"""
+com.motorola.demo,otro,1347372,Modo demo de Motorola

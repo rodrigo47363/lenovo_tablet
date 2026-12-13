@@ -1,0 +1,15 @@
+ch.protonmail.android
+com.aurora.store
+com.google.android.apps.nbu.files
+com.google.android.calculator
+com.microsoft.bing.wallpapers
+com.microsoft.office.officehubrow
+com.microsoft.office.onenote
+com.steadfastinnovation.android.projectpapyrus
+com.tblenovo.soundrecorder
+com.wacom.bamboopapertab
+io.github.samolego.canta
+moe.shizuku.privileged.api
+org.fdroid.fdroid
+org.mozilla.firefox
+proton.android.pass
