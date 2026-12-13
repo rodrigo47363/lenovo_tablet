@@ -11,12 +11,12 @@ e27efb602ce7fca795e3c7a01eb780794a816f84d96755db5a13f9539b951478  ./artifacts/sh
 e1cbcf06a3ebaf7316c8de36127eb559e45b53feac6b185fc98d175b033e40a1  ./artifacts/shark/Shark-en_2.6.1.apk
 d39fdc55477341a2f3c2eda50f62deef7899a60b37606f8ae71f899c03333862  ./docs/01-dispositivo.md
 7de9ecae83bd01f1d27c2477243c5861cec0ad9587b672518b9036edc160d0c8  ./docs/02-cronologia.md
-4f05ebfc5c6bf3846f00c74e9475c2fdb08785ec50e15944b1f0a5302ca2bcbb  ./docs/03-diagnostico-tecnico.md
+be65044a62e2c1b0e728890ff1316c49912b70e220869fd8ca440f146b2bae16  ./docs/03-diagnostico-tecnico.md
 c2f9f4ba716f92697af6def7aeec2ff0efb2bca829b3f892dd5fd89190825aa5  ./docs/04-cambios-y-reversion.md
 8e6ce9997f41e67c5420810bf32964950ac2769412cdc6dedff163bc32f04977  ./docs/05-estado-actual.md
 cb94b4d263c23a74e7fc8476a8c3c10163dab58326a7db7fee293c61b7c36cbc  ./docs/06-inventario-apps.md
-81575e7068d5db4116343ac9dd522a95dda3cf25facb7ff8fae7492d0572206c  ./docs/07-frp-y-seguridad.md
-d1de34a79f614da6f5b65a6fd863d7b0274b906aed40ec002279f5f051c3c33d  ./docs/08-comandos.md
+b687d5a510dab031d9fdbc0fa2f51c00ab420e37cbe42ec84331f835cce14783  ./docs/07-frp-y-seguridad.md
+a2b000e14d2bff575529e12fcabd1fb6025d8e5666e505b6bf143cd80db72548  ./docs/08-comandos.md
 f7842cb9fd1fc71fb2ae06b715645e0bfaa093154afd12644f3300d429de30e4  ./docs/09-pendientes-y-riesgos.md
 5c6b4f73efe9b1333f92875ee6402bb34603c81b1b975594d2fc493495ab1221  ./docs/10-herramientas-y-archivos.md
 f6abf7b50b25ac63af525c9955c4dfe642f4d925baa2b6ab10e182b6b47eed4e  ./docs/README.md

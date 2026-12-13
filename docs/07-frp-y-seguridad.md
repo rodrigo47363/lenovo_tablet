@@ -99,6 +99,27 @@ desbloqueo OEM no está permitido.
 
 ---
 
+## Cómo cambiar la cuenta temporal por la del cliente
+
+Cada vez que se agregan o quitan cuentas Google, Google Play Services ejecuta
+`FrpUpdateIntentOperation` y reescribe el bloque FRP con las cuentas activas. Para
+entregar el equipo al cliente sin dejar el FRP sin llave:
+
+1. **Agregar primero la cuenta del cliente** (con Wi-Fi): **Ajustes → Cuentas →
+   Agregar cuenta → Google**.
+2. **Verificar (opcional por ADB)** que Play Services reescribió el bloque
+   (`Updating data block` → `Write complete`).
+3. **Solo después, quitar la cuenta temporal**: **Ajustes → Cuentas → Google** →
+   elegir la cuenta temporal → **Quitar cuenta**. Play Services volverá a reescribir
+   el bloque FRP dejando únicamente la cuenta del cliente.
+4. **Cambiar o quitar el patrón de pantalla** desde **Ajustes → Seguridad → Bloqueo
+   de pantalla** según lo que pida el cliente.
+
+> **Regla:** nunca dejar **0 cuentas Google** antes de agregar la del cliente, ni
+> hacer restablecimiento de fábrica con la cuenta temporal todavía vinculada.
+
+---
+
 ## Estado del FRP en una línea
 
 > La protección **sigue armada a nivel de arranque**, pero su contenido ya apunta a la

@@ -192,7 +192,27 @@ al patrón; el campo `lockscreen sufficient` sale redactado en el log).
 
 ---
 
-## 10. Resumen de causas raíz
+## 10. Bloqueo de pantalla rechazado antes de provisionar
+
+**Síntoma (`19:56:50`):** `locksettings set-pattern` fallaba con:
+
+```text
+java.lang.SecurityException: Cannot change credential in SUW while factory reset protection is not resolved yet
+    at com.android.server.locksettings.LockSettingsService.enforceFrpResolved(LockSettingsService.java:1033)
+    at com.android.server.locksettings.LockSettingsService.setLockCredential(LockSettingsService.java:1639)
+```
+
+**Causa:** mientras el equipo seguía marcado en SUW (`user_setup_complete=0`,
+`device_provisioned=0`) y con `secure_frp_mode=1`, `LockSettingsService.enforceFrpResolved()`
+impedía crear patrón o PIN.
+
+**Resolución:** tras deshabilitar el Setup Wizard y marcar `user_setup_complete=1` y
+`device_provisioned=1`, `secure_frp_mode` bajó solo a `0` (`20:49:47`) y a las
+`20:56:27` ya se pudo establecer el patrón desde Ajustes (`CredentialType: Pattern`).
+
+---
+
+## 11. Resumen de causas raíz
 
 | Síntoma | Causa raíz | Arreglo aplicado |
 |---|---|---|
@@ -202,5 +222,6 @@ al patrón; el campo `lockscreen sufficient` sale redactado en el log).
 | App info no abre | guarda `before SUW completed` | equipo provisionado |
 | Instalar apps falla | `markAsSealed()` + FRP | `secure_frp_mode=0` tras provisionar |
 | `pm install` de `/sdcard` | SELinux FUSE | usar `/data/local/tmp` o `adb install` |
+| Bloqueo de pantalla falla | `LockSettingsService.enforceFrpResolved()` en SUW | provisionar equipo (`secure_frp_mode=0`) |
 | Shark crashea | R8/minSdk 33 + kernel no soportado | abandonado |
 | FRP atado a cuenta vieja | bloque persistente sin reescribir | agregar cuenta nueva → Google reescribe |

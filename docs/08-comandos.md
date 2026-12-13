@@ -106,6 +106,10 @@ Orden exacto para dejar operativos **barra de notificaciones**, **Home**, **Reci
      ```bash
      adb -s HA1NKLG3 logcat -d | grep -iE "FrpUpdateIntentOperation|FactoryResetProtectionManager|PersistentDataBlockImpl"
      ```
+8. **Si se usó una cuenta temporal y se va a entregar al cliente:**
+   - **Primero** agregar la cuenta Google del cliente en **Ajustes → Cuentas → Agregar cuenta → Google** y comprobar en `logcat` que aparece `Write complete`.
+   - **Después** quitar la cuenta temporal en **Ajustes → Cuentas → Google → Quitar cuenta** (nunca dejar 0 cuentas antes de agregar la del cliente).
+   - Ajustar o quitar el patrón en **Ajustes → Seguridad → Bloqueo de pantalla**.
 
 ---
 
